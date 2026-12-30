@@ -6,8 +6,8 @@ import '../styles/delivery-responsive.css';
 
 const year = new Date().getFullYear();
 const BASE = import.meta.env.BASE_URL;
-	const TESTERS = `${BASE}testers/`;
-	const WHATSAPP = 'https://wa.me/5355633131';
+const TESTERS = `${BASE}testers/`;
+const WHATSAPP = 'https://wa.me/5355633131';
 const TELEGRAM = 'https://t.me/+5355633131';
 const EMAIL = 'mailto:janderdeveloper@gmail.com?subject=Quiero%20usar%20ComPay%20Delivery';
 
@@ -20,19 +20,16 @@ const description =
 	<div class="page">
 		<header class="topbar">
 			<div class="container topbar-inner">
-				<a class="brand" href={BASE} aria-label="ComPay">
+				<a class="brand" href={BASE} aria-label="ComPay Delivery">
 					<span class="brand-mark" aria-hidden="true"></span>
 					<span class="brand-name">ComPay <span class="brand-sub">Delivery</span></span>
 				</a>
 				<nav class="nav" aria-label="Navegación principal">
 					<a href="#como-funciona">Cómo funciona</a>
-					<a href="#features">Funciones</a>
-					<a href="#mensajeros">Mensajeros</a>
 					<a href={TESTERS}>Tester</a>
-					<a href="#faq">Preguntas</a>
 				</nav>
 				<div class="nav-cta">
-					<a class="btn" href={WHATSAPP} target="_blank" rel="noopener noreferrer">Únete a la beta</a>
+					<a class="btn" href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
 				</div>
 			</div>
 		</header>
@@ -50,48 +47,20 @@ const description =
 						</h1>
 						<p class="hero-sub">
 							Pide desde la app, sigue a tu mensajero en el mapa y paga como prefieras.
-							ComPay Delivery conecta lo que necesitas con un mensajero verificado que lo lleva.
 						</p>
 						<div class="hero-cta">
 							<a class="btn btn-primary" href={TESTERS}>
 								Conviértete en tester
 							</a>
-							<a class="btn" href="#como-funciona">Cómo funciona</a>
-						</div>
-						<div class="hero-metrics">
-							<div class="metric">
-								<span class="metric-n">Mapa</span>
-								<span class="metric-l muted">En tiempo real</span>
-							</div>
-							<div class="metric-sep"></div>
-							<div class="metric">
-								<span class="metric-n">3</span>
-								<span class="metric-l muted">Formas de pago</span>
-							</div>
-							<div class="metric-sep"></div>
-							<div class="metric">
-								<span class="metric-n">✓</span>
-								<span class="metric-l muted">Mensajero verificado</span>
-							</div>
 						</div>
 					</div>
-				</div>
-			</section>
-
-			<section class="strip">
-				<div class="container strip-inner">
-					<span class="strip-item"><i class="dot green"></i>Mensajeros verificados</span>
-					<span class="strip-item"><i class="dot blue"></i>Seguimiento en mapa</span>
-					<span class="strip-item"><i class="dot purple"></i>Chat directo</span>
-					<span class="strip-item"><i class="dot orange"></i>Efectivo, Transfermóvil o EnZona</span>
 				</div>
 			</section>
 
 			<section id="como-funciona" class="section">
 				<div class="container">
 					<div class="section-head">
-						<span class="section-label">El flujo</span>
-						<h2>Pedir y recibir, sin complicaciones</h2>
+						<h2>Cómo funciona</h2>
 						<p class="muted">Tres pasos para que tu pedido o paquete llegue a donde lo necesitas.</p>
 					</div>
 					<div class="flow">
@@ -100,8 +69,7 @@ const description =
 							<div class="flow-body">
 								<h3>Pide en segundos</h3>
 								<p>
-									Elige qué quieres enviar, la dirección de origen y destino, y el momento.
-									Como tu pedido, así como un paquete de documentos o compras.
+									Elige qué quieres enviar, la dirección de origen y destino, y el momento. Como tu pedido, así como un paquete de documentos o compras.
 								</p>
 							</div>
 						</div>
@@ -110,8 +78,7 @@ const description =
 							<div class="flow-body">
 								<h3>Sigue al mensajero en el mapa</h3>
 								<p>
-									Un mensajero acepta el pedido. Verás su ubicación en tiempo real, podrás
-									chatear con él y coordinar direcciones o horarios desde la app.
+									Un mensajero acepta el pedido. Verás su ubicación en tiempo real, podrás chatear con él y coordinar direcciones o horarios desde la app.
 								</p>
 							</div>
 						</div>
@@ -120,125 +87,10 @@ const description =
 							<div class="flow-body">
 								<h3>Recibe y paga como prefieras</h3>
 								<p>
-									Al recibir, confirma la entrega con el código que te muestre la app.
-									Paga en efectivo, Transfermóvil o EnZona, según lo disponible en tu zona.
+									Al recibir, confirma la entrega con el código que te muestre la app. Paga en efectivo, Transfermóvil o EnZona, según lo disponible en tu zona.
 								</p>
 							</div>
 						</div>
-					</div>
-				</div>
-			</section>
-
-			<section id="features" class="section section-alt">
-				<div class="container">
-					<div class="section-head">
-						<span class="section-label">Funciones</span>
-						<h2>Hecho para que la entrega sea tranquila</h2>
-						<p class="muted">Lo básico bien resuelto: claro, rápido y sin sorpresas.</p>
-					</div>
-					<div class="feat-grid">
-						<article class="card feat-card">
-							<div class="feat-ico">
-								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-							</div>
-							<h4>Seguimiento en mapa</h4>
-							<p class="muted">Ve la ruta y la posición del mensajero mientras avanza hacia ti.</p>
-						</article>
-						<article class="card feat-card">
-							<div class="feat-ico">
-								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-							</div>
-							<h4>Chat directo</h4>
-							<p class="muted">Coordina direcciones, llamadas y detalles sin salir de la app.</p>
-						</article>
-						<article class="card feat-card">
-							<div class="feat-ico">
-								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-							</div>
-							<h4>Pagos flexibles</h4>
-							<p class="muted">Efectivo, Transfermóvil o EnZona, según lo que puedas usar en el momento.</p>
-						</article>
-						<article class="card feat-card">
-							<div class="feat-ico">
-								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-							</div>
-							<h4>Mensajeros verificados</h4>
-							<p class="muted">Cuentas revisadas y confirmación de entrega con código para proteger el paquete.</p>
-						</article>
-					</div>
-				</div>
-			</section>
-
-			<section id="mensajeros" class="section">
-				<div class="container courier-inner">
-					<div class="courier-copy">
-						<span class="section-label">Para mensajeros</span>
-						<h2>Ganá entregando a tu ritmo</h2>
-						<p class="muted">
-							Recibí pedidos cerca de tu zona, aceptá lo que puedas cubrir y coordiná todo
-							desde la app. Sin horarios rígidos y con pagos por entrega.
-						</p>
-						<ul class="check-list">
-							<li><span class="chk">✓</span> Pedidos según tu disponibilidad</li>
-							<li><span class="chk">✓</span> Seguimiento y pagos en la app</li>
-							<li><span class="chk">✓</span> Verificación de cuenta</li>
-						</ul>
-						<a class="btn btn-primary" href={TELEGRAM} target="_blank" rel="noopener noreferrer">
-							Quiero ser mensajero
-						</a>
-					</div>
-				</div>
-			</section>
-
-			<section id="disponibilidad" class="section section-beta">
-				<div class="container">
-					<div class="beta-box card">
-						<div>
-							<span class="section-label">Está en beta</span>
-							<h2>La app todavía no está en las tiendas</h2>
-							<p class="muted">
-								Estamos probando ComPay Delivery con usuarios y mensajeros para
-								mejorar la experiencia antes del lanzamiento. Conviértete en tester
-								para probar la app y ayudarnos a mejorarla; cuando esté lista,
-								estará disponible para todos.
-							</p>
-						</div>
-						<div class="beta-actions">
-							<a class="btn btn-primary" href={TESTERS}>Conviértete en tester</a>
-							<a class="btn" href={TELEGRAM} target="_blank" rel="noopener noreferrer">Telegram</a>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section id="faq" class="section">
-				<div class="container">
-					<div class="section-head">
-						<span class="section-label">Preguntas</span>
-						<h2>Lo que suele preguntarse</h2>
-					</div>
-					<div class="faq-grid">
-						<details class="card faq-item">
-							<summary>¿ComPay Delivery está disponible?</summary>
-							<p class="muted">
-								Está en beta y aún no está en Google Play ni App Store de forma
-								pública. Puedes convertirte en tester desde la página de testers y
-								probarla por Android; cuando esté lista, estará disponible para todos.
-							</p>
-						</details>
-						<details class="card faq-item">
-							<summary>¿Cómo pago?</summary>
-							<p class="muted">
-								En efectivo, Transfermóvil o EnZona, según lo disponible en tu zona y la
-								entrega. El método se confirma al crear el pedido.
-							</p>
-						</details>
-						<details class="card faq-item">
-							<summary>¿Cómo me vuelvo mensajero?</summary>
-							<p class="muted">
-								Escríbenos por WhatsApp o Telegram. Coordinamos el proceso de alta y verificación.
-							</p>
-						</details>
 					</div>
 				</div>
 			</section>
@@ -255,7 +107,6 @@ const description =
 							<a class="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
 							<a class="btn" href={TELEGRAM} target="_blank" rel="noopener noreferrer">Telegram</a>
 							<a class="btn" href={EMAIL}>Email</a>
-							<a class="btn" href={BASE}>App para negocios</a>
 						</div>
 					</div>
 				</div>
@@ -265,7 +116,7 @@ const description =
 		<footer class="footer">
 			<div class="container footer-inner">
 				<div class="footer-brand">
-					<a class="brand" href={BASE} aria-label="ComPay">
+					<a class="brand" href={BASE} aria-label="ComPay Delivery">
 						<span class="brand-mark" aria-hidden="true"></span>
 						<span class="brand-name">ComPay <span class="brand-sub">Delivery</span></span>
 					</a>
@@ -273,15 +124,11 @@ const description =
 				</div>
 				<nav class="footer-nav" aria-label="Navegación del pie">
 					<a href="#como-funciona">Cómo funciona</a>
-					<a href="#features">Funciones</a>
-					<a href="#mensajeros">Mensajeros</a>
 					<a href={TESTERS}>Tester</a>
-					<a href="#faq">Preguntas</a>
-					<a href={BASE}>App para negocios</a>
+					<a href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
 				</nav>
 				<p class="muted footer-copy">© {year} ComPay Delivery</p>
 			</div>
 		</footer>
 	</div>
 </Layout>
-
