@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import TesterSection from './TesterSection.astro';
 import '../styles/delivery.css';
 import '../styles/delivery-sections.css';
 import '../styles/delivery-responsive.css';
@@ -9,6 +10,8 @@ const BASE = import.meta.env.BASE_URL;
 const WHATSAPP = 'https://wa.me/5355633131';
 const TELEGRAM = 'https://t.me/+5355633131';
 const EMAIL = 'mailto:janderdeveloper@gmail.com?subject=Quiero%20usar%20ComPay%20Delivery';
+const CLIENT_TESTING = 'https://play.google.com/apps/testing/com.devj.delivery_client';
+const COURIER_TESTING = 'https://play.google.com/apps/testing/com.devj.delivery_courier';
 
 const title = 'ComPay Delivery — Pide y sigue tu pedido en minutos';
 const description =
@@ -27,6 +30,7 @@ const description =
 					<a href="#como-funciona">Cómo funciona</a>
 					<a href="#features">Funciones</a>
 					<a href="#mensajeros">Mensajeros</a>
+					<a href="#tester">Tester</a>
 					<a href="#faq">Preguntas</a>
 				</nav>
 				<div class="nav-cta">
@@ -51,8 +55,8 @@ const description =
 							ComPay Delivery conecta lo que necesitas con un mensajero verificado que lo lleva.
 						</p>
 						<div class="hero-cta">
-							<a class="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-								Únete a la beta
+							<a class="btn btn-primary" href="#tester">
+								Conviértete en tester
 							</a>
 							<a class="btn" href="#como-funciona">Cómo funciona</a>
 						</div>
@@ -295,20 +299,27 @@ const description =
 							<span class="section-label">Está en beta</span>
 							<h2>La app todavía no está en las tiendas</h2>
 							<p class="muted">
-								Estamos probando ComPay Delivery con usuarios y mensajeros para mejorar la
-								experiencia antes del lanzamiento. Únete al canal y te avisamos cuando esté
-								disponible para descargar.
+								Estamos probando ComPay Delivery con usuarios y mensajeros para
+								mejorar la experiencia antes del lanzamiento. Conviértete en tester
+								para probar la app y ayudarnos a mejorarla; cuando esté lista,
+								estará disponible para todos.
 							</p>
 						</div>
 						<div class="beta-actions">
-							<a class="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-								Únete por WhatsApp
-							</a>
+							<a class="btn btn-primary" href="#tester">Conviértete en tester</a>
 							<a class="btn" href={TELEGRAM} target="_blank" rel="noopener noreferrer">Telegram</a>
 						</div>
 					</div>
 				</div>
 			</section>
+
+			<TesterSection
+				whatsapp={WHATSAPP}
+				telegram={TELEGRAM}
+				email={EMAIL}
+				clientTesting={CLIENT_TESTING}
+				courierTesting={COURIER_TESTING}
+			/>
 
 			<section id="faq" class="section">
 				<div class="container">
@@ -320,8 +331,9 @@ const description =
 						<details class="card faq-item">
 							<summary>¿ComPay Delivery está disponible?</summary>
 							<p class="muted">
-								Está en beta y aún no está en Google Play ni App Store. Únete al canal de
-								WhatsApp o Telegram y te avisamos cuando esté lista para descargar.
+								Está en beta y aún no está en Google Play ni App Store de forma
+								pública. Puedes convertirte en tester desde la sección de testers y
+								probarla por Android; cuando esté lista, estará disponible para todos.
 							</p>
 						</details>
 						<details class="card faq-item">
@@ -387,6 +399,7 @@ const description =
 					<a href="#como-funciona">Cómo funciona</a>
 					<a href="#features">Funciones</a>
 					<a href="#mensajeros">Mensajeros</a>
+					<a href="#tester">Tester</a>
 					<a href="#faq">Preguntas</a>
 					<a href={BASE}>App para negocios</a>
 				</nav>

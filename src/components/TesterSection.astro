@@ -1,0 +1,352 @@
+---
+interface Props {
+	whatsapp: string;
+	telegram: string;
+	email: string;
+	clientTesting: string;
+	courierTesting: string;
+}
+
+const {
+	whatsapp,
+	telegram,
+	email,
+	clientTesting,
+	courierTesting,
+} = Astro.props;
+---
+
+<section id="tester" class="section section-tester">
+	<div class="container">
+		<div class="section-head">
+			<span class="section-label">Programa de testers</span>
+			<h2>Conviértete en tester</h2>
+			<p class="muted">
+				Prueba ComPay Delivery antes que nadie. La prueba cerrada es para Android y tapa un
+				par de minutos.
+			</p>
+		</div>
+
+		<div class="tester-apps">
+			<article class="card tester-app">
+				<div class="tester-app-head">
+					<span class="chip">Cliente</span>
+					<h3>ComPay Delivery</h3>
+				</div>
+				<p>
+					Pide pedidos y paquetes, sigue a tu mensajero en el mapa y paga como prefieras.
+				</p>
+				<div class="tester-actions">
+					<a class="btn btn-primary" href={clientTesting} target="_blank" rel="noopener noreferrer">
+						Activar prueba en Play
+					</a>
+				</div>
+			</article>
+
+			<article class="card tester-app">
+				<div class="tester-app-head">
+					<span class="chip">Mensajero</span>
+					<h3>ComPay Courier</h3>
+				</div>
+				<p>
+					Recibe pedidos, acepta los que puedas cubrir y coordina la entrega desde la app.
+				</p>
+				<div class="tester-actions">
+					<a class="btn btn-primary" href={courierTesting} target="_blank" rel="noopener noreferrer">
+						Activar prueba en Play
+					</a>
+				</div>
+			</article>
+		</div>
+
+		<div class="tester-steps">
+			<div class="tester-step">
+				<span class="tester-step-n">01</span>
+				<div>
+					<h3>Abre el enlace de prueba</h3>
+					<p>
+						Usa tu teléfono Android y la cuenta de Google Play que quieras usar para la
+						prueba. Toca el botón de la app que elijas.
+					</p>
+				</div>
+			</div>
+			<div class="tester-step">
+				<span class="tester-step-n">02</span>
+				<div>
+					<h3>Actívalo y descarga</h3>
+					<p>
+						Toca “Convertirse en tester” y luego “Descargar” o “Instalar”. Si no aparece
+						el botón, repite el paso con la misma cuenta.
+					</p>
+				</div>
+			</div>
+		</div>
+
+		<div class="tester-done card">
+			<div class="tester-done-icon" aria-hidden="true">✓</div>
+			<div>
+				<h3>¡Listo, eres tester!</h3>
+				<p>
+					Si el botón “Install” no aparece, espera unos minutos y vuelve a abrir el enlace
+					de prueba. Puedes abrir la ficha de la app desde los botones de abajo.
+				</p>
+			</div>
+			<div class="tester-done-actions">
+				<a class="btn" href={clientTesting} target="_blank" rel="noopener noreferrer">
+					Abrir prueba cliente
+				</a>
+				<a class="btn" href={courierTesting} target="_blank" rel="noopener noreferrer">
+					Abrir prueba mensajero
+				</a>
+			</div>
+		</div>
+
+		<div class="tester-help card">
+			<div>
+				<h3>¿Te trabas?</h3>
+				<p>
+					Comprueba que usas la cuenta de Play correcta, repite el paso y, si el problema
+					persiste, escríbenos.
+				</p>
+			</div>
+			<div class="tester-help-btns">
+				<a class="btn btn-primary" href={whatsapp} target="_blank" rel="noopener noreferrer">
+					WhatsApp
+				</a>
+				<a class="btn" href={telegram} target="_blank" rel="noopener noreferrer">Telegram</a>
+				<a class="btn" href={email}>Email</a>
+			</div>
+		</div>
+
+		<div class="section-head tester-faq-head">
+			<span class="section-label">Preguntas</span>
+			<h2>Antes de empezar</h2>
+		</div>
+
+		<div class="faq-grid">
+			<details class="card faq-item">
+				<summary>¿Qué app probar?</summary>
+				<p class="muted">
+					Puedes probar la app de clientes o la de mensajeros. Cada una tiene su enlace de
+					prueba de Play arriba.
+				</p>
+			</details>
+			<details class="card faq-item">
+				<summary>¿Necesito unir un grupo de Google?</summary>
+				<p class="muted">
+					No. El enlace de prueba de Play te añade como tester directamente.
+				</p>
+			</details>
+			<details class="card faq-item">
+				<summary>¿Qué cuenta de Google uso?</summary>
+				<p class="muted">
+					La misma que quieras usar en Play Store. Si tienes varias, comprueba cuál está
+					activa.
+				</p>
+			</details>
+			<details class="card faq-item">
+				<summary>¿La prueba es gratis?</summary>
+				<p class="muted">Sí. La prueba cerrada no cuesta nada.</p>
+			</details>
+			<details class="card faq-item">
+				<summary>No me aparece el botón de instalar</summary>
+				<p class="muted">
+					Espera unos minutos, asegúrate de estar con la cuenta de Play correcta y repite el
+					enlace de prueba. Si sigue, escríbenos.
+				</p>
+			</details>
+			<details class="card faq-item">
+				<summary>¿Está disponible para iPhone?</summary>
+				<p class="muted">
+					Esta guía es para Android. Si usas iPhone, escríbenos y te orientamos.
+				</p>
+			</details>
+			<details class="card faq-item">
+				<summary>¿Cómo dejo de ser tester?</summary>
+				<p class="muted">
+					En la página de prueba de Play, busca la opción para abandonar el programa de
+					testers.
+				</p>
+			</details>
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-tester {
+		background: linear-gradient(180deg, rgba(91, 79, 207, 0.08), transparent 70%);
+		border-top: 1px solid rgba(91, 79, 207, 0.14);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+	}
+
+	.tester-apps {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 14px;
+		margin-bottom: 28px;
+	}
+
+	.tester-app {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		padding: 22px;
+	}
+
+	.tester-app-head {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+
+	.tester-app-head h3 {
+		margin: 0;
+	}
+
+	.tester-app p {
+		margin: 0;
+		font-size: 14px;
+		line-height: 1.55;
+	}
+
+	.tester-actions {
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+		margin-top: auto;
+	}
+
+	.tester-steps {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 14px;
+		margin-bottom: 28px;
+	}
+
+	.tester-step {
+		display: grid;
+		grid-template-columns: 44px 1fr;
+		gap: 14px;
+		padding: 20px;
+		border-radius: 18px;
+		background: rgba(255, 255, 255, 0.04);
+		border: 1px solid rgba(255, 255, 255, 0.08);
+	}
+
+	.tester-step-n {
+		width: 40px;
+		height: 40px;
+		display: grid;
+		place-items: center;
+		border-radius: 50%;
+		background: rgba(91, 79, 207, 0.18);
+		border: 1px solid rgba(91, 79, 207, 0.3);
+		font-size: 12px;
+		font-weight: 900;
+		color: #a78bfa;
+	}
+
+	.tester-step h3 {
+		margin: 0 0 6px;
+	}
+
+	.tester-step p {
+		margin: 0;
+		font-size: 14px;
+		line-height: 1.55;
+	}
+
+	.tester-done {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+		padding: 24px;
+		margin-bottom: 28px;
+	}
+
+	.tester-done-icon {
+		width: 48px;
+		height: 48px;
+		border-radius: 50%;
+		background: rgba(34, 197, 94, 0.16);
+		border: 1px solid rgba(34, 197, 94, 0.3);
+		color: #4ade80;
+		display: grid;
+		place-items: center;
+		font-size: 22px;
+		font-weight: 900;
+		flex-shrink: 0;
+	}
+
+	.tester-done h3 {
+		margin: 0 0 6px;
+	}
+
+	.tester-done p {
+		margin: 0;
+		font-size: 14px;
+		line-height: 1.55;
+	}
+
+	.tester-done-actions {
+		display: flex;
+		gap: 10px;
+		flex-wrap: wrap;
+		margin-left: auto;
+	}
+
+	.tester-help {
+		display: flex;
+		align-items: center;
+		gap: 24px;
+		padding: 24px;
+		margin-bottom: 28px;
+	}
+
+	.tester-help h3 {
+		margin: 0 0 6px;
+	}
+
+	.tester-help p {
+		margin: 0;
+		font-size: 14px;
+		line-height: 1.55;
+		max-width: 60ch;
+	}
+
+	.tester-help-btns {
+		display: flex;
+		gap: 10px;
+		flex-wrap: wrap;
+		margin-left: auto;
+	}
+
+	.tester-faq-head {
+		margin-top: 8px;
+	}
+
+	@media (max-width: 980px) {
+		.tester-apps,
+		.tester-steps {
+			grid-template-columns: 1fr;
+		}
+
+		.tester-done,
+		.tester-help {
+			flex-direction: column;
+			align-items: flex-start;
+		}
+
+		.tester-done-actions,
+		.tester-help-btns {
+			margin-left: 0;
+		}
+	}
+
+	@media (max-width: 680px) {
+		.tester-done,
+		.tester-help {
+			padding: 20px;
+		}
+	}
+</style>
