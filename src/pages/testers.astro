@@ -1,0 +1,69 @@
+---
+import Layout from '../layouts/Layout.astro';
+import TesterSection from '../components/TesterSection.astro';
+import '../styles/delivery.css';
+import '../styles/delivery-sections.css';
+import '../styles/delivery-responsive.css';
+
+const year = new Date().getFullYear();
+const BASE = import.meta.env.BASE_URL;
+const WHATSAPP = 'https://wa.me/5355633131';
+const EMAIL = 'mailto:janderdeveloper@gmail.com?subject=Quiero%20usar%20ComPay%20Delivery';
+const CLIENT_TESTING = 'https://play.google.com/apps/testing/com.devj.delivery_client';
+const COURIER_TESTING = 'https://play.google.com/apps/testing/com.devj.delivery_courier';
+
+const title = 'Conviértete en tester — ComPay Delivery';
+const description =
+	'Únete a las pruebas cerradas de ComPay Delivery y ComPay Courier para Android. Activa la prueba en Google Play y ayuda a mejorar la app antes del lanzamiento.';
+---
+
+<Layout title={title} description={description}>
+	<div class="page">
+		<header class="topbar">
+			<div class="container topbar-inner">
+				<a class="brand" href={`${BASE}delivery/`} aria-label="ComPay Delivery">
+					<span class="brand-mark" aria-hidden="true"></span>
+					<span class="brand-name">ComPay <span class="brand-sub">Delivery</span></span>
+				</a>
+				<nav class="nav" aria-label="Navegación principal">
+					<a href={`${BASE}delivery/`}>Landing</a>
+					<a href={`${BASE}delivery/#como-funciona`}>Cómo funciona</a>
+					<a href={`${BASE}delivery/#mensajeros`}>Mensajeros</a>
+					<a href={`${BASE}delivery/#contacto`}>Contacto</a>
+				</nav>
+				<div class="nav-cta">
+					<a class="btn" href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<TesterSection
+				whatsapp={WHATSAPP}
+				telegram="https://t.me/+5355633131"
+				email={EMAIL}
+				clientTesting={CLIENT_TESTING}
+				courierTesting={COURIER_TESTING}
+			/>
+		</main>
+
+		<footer class="footer">
+			<div class="container footer-inner">
+				<div class="footer-brand">
+					<a class="brand" href={`${BASE}delivery/`} aria-label="ComPay Delivery">
+						<span class="brand-mark" aria-hidden="true"></span>
+						<span class="brand-name">ComPay <span class="brand-sub">Delivery</span></span>
+					</a>
+					<p class="muted footer-tag">Prueba cerrada para Android.</p>
+				</div>
+				<nav class="footer-nav" aria-label="Navegación del pie">
+					<a href={`${BASE}delivery/`}>Landing</a>
+					<a href={`${BASE}delivery/#como-funciona`}>Cómo funciona</a>
+					<a href={`${BASE}delivery/#mensajeros`}>Mensajeros</a>
+					<a href={`${BASE}delivery/#contacto`}>Contacto</a>
+				</nav>
+				<p class="muted footer-copy">© {year} ComPay Delivery</p>
+			</div>
+		</footer>
+	</div>
+</Layout>

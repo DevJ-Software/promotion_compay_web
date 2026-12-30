@@ -1,17 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import TesterSection from './TesterSection.astro';
 import '../styles/delivery.css';
 import '../styles/delivery-sections.css';
 import '../styles/delivery-responsive.css';
 
 const year = new Date().getFullYear();
 const BASE = import.meta.env.BASE_URL;
-const WHATSAPP = 'https://wa.me/5355633131';
+	const TESTERS = `${BASE}testers/`;
+	const WHATSAPP = 'https://wa.me/5355633131';
 const TELEGRAM = 'https://t.me/+5355633131';
 const EMAIL = 'mailto:janderdeveloper@gmail.com?subject=Quiero%20usar%20ComPay%20Delivery';
-const CLIENT_TESTING = 'https://play.google.com/apps/testing/com.devj.delivery_client';
-const COURIER_TESTING = 'https://play.google.com/apps/testing/com.devj.delivery_courier';
 
 const title = 'ComPay Delivery — Pide y sigue tu pedido en minutos';
 const description =
@@ -30,7 +28,7 @@ const description =
 					<a href="#como-funciona">Cómo funciona</a>
 					<a href="#features">Funciones</a>
 					<a href="#mensajeros">Mensajeros</a>
-					<a href="#tester">Tester</a>
+					<a href={TESTERS}>Tester</a>
 					<a href="#faq">Preguntas</a>
 				</nav>
 				<div class="nav-cta">
@@ -55,7 +53,7 @@ const description =
 							ComPay Delivery conecta lo que necesitas con un mensajero verificado que lo lleva.
 						</p>
 						<div class="hero-cta">
-							<a class="btn btn-primary" href="#tester">
+							<a class="btn btn-primary" href={TESTERS}>
 								Conviértete en tester
 							</a>
 							<a class="btn" href="#como-funciona">Cómo funciona</a>
@@ -306,20 +304,12 @@ const description =
 							</p>
 						</div>
 						<div class="beta-actions">
-							<a class="btn btn-primary" href="#tester">Conviértete en tester</a>
+							<a class="btn btn-primary" href={TESTERS}>Conviértete en tester</a>
 							<a class="btn" href={TELEGRAM} target="_blank" rel="noopener noreferrer">Telegram</a>
 						</div>
 					</div>
 				</div>
 			</section>
-
-			<TesterSection
-				whatsapp={WHATSAPP}
-				telegram={TELEGRAM}
-				email={EMAIL}
-				clientTesting={CLIENT_TESTING}
-				courierTesting={COURIER_TESTING}
-			/>
 
 			<section id="faq" class="section">
 				<div class="container">
@@ -332,7 +322,7 @@ const description =
 							<summary>¿ComPay Delivery está disponible?</summary>
 							<p class="muted">
 								Está en beta y aún no está en Google Play ni App Store de forma
-								pública. Puedes convertirte en tester desde la sección de testers y
+								pública. Puedes convertirte en tester desde la página de testers y
 								probarla por Android; cuando esté lista, estará disponible para todos.
 							</p>
 						</details>
@@ -399,7 +389,7 @@ const description =
 					<a href="#como-funciona">Cómo funciona</a>
 					<a href="#features">Funciones</a>
 					<a href="#mensajeros">Mensajeros</a>
-					<a href="#tester">Tester</a>
+					<a href={TESTERS}>Tester</a>
 					<a href="#faq">Preguntas</a>
 					<a href={BASE}>App para negocios</a>
 				</nav>
