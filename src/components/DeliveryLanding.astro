@@ -7,13 +7,13 @@ import '../styles/delivery-responsive.css';
 const year = new Date().getFullYear();
 const BASE = import.meta.env.BASE_URL;
 const TESTERS = `${BASE}testers/`;
-const WHATSAPP = 'https://wa.me/5355633131';
+const WHATSAPP = 'https://wa.me/5355633131?text=Hola,%20quiero%20saber%20más%20sobre%20ComPay%20Delivery';
 const TELEGRAM = 'https://t.me/+5355633131';
 const EMAIL = 'mailto:janderdeveloper@gmail.com?subject=Quiero%20usar%20ComPay%20Delivery';
 
-const title = 'ComPay Delivery — Pide y sigue tu pedido en minutos';
+const title = 'ComPay Delivery — Pedidos y paquetes entregados en minutos';
 const description =
-	'App de entrega de comidas y paquetes con mensajeros verificados, seguimiento en tiempo real y pagos flexibles. Únete a la beta de ComPay Delivery.';
+	'La app de entregas más rápida y segura. Mensajeros verificados, seguimiento GPS en tiempo real y pagos flexibles. ¡Únete al beta!';
 ---
 
 <Layout title={title} description={description}>
@@ -26,10 +26,10 @@ const description =
 				</a>
 				<nav class="nav" aria-label="Navegación principal">
 					<a href="#como-funciona">Cómo funciona</a>
-					<a href={TESTERS}>Tester</a>
+					<a href={TESTERS}>Ser Tester 🚀</a>
 				</nav>
 				<div class="nav-cta">
-					<a class="btn" href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+					<a class="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">💬 Escribir por WhatsApp</a>
 				</div>
 			</div>
 		</header>
@@ -40,17 +40,20 @@ const description =
 					<div class="hero-copy">
 						<div class="hero-badge">
 							<span class="badge-pulse"></span>
-							App de entrega · Beta abierto
+							🚀 Beta Abierto · Envíos & Comida
 						</div>
 						<h1>
-							Tu pedido o paquete, <span class="grad">entregado en minutos</span>.
+							Tu pedido o paquete, <span class="grad">entregado en minutos con total garantía</span>.
 						</h1>
 						<p class="hero-sub">
-							Pide desde la app, sigue a tu mensajero en el mapa y paga como prefieras.
+							Pide desde la app, sigue a tu mensajero en tiempo real en el mapa y paga con total flexibilidad. Rápido, seguro y sin complicaciones.
 						</p>
 						<div class="hero-cta">
 							<a class="btn btn-primary" href={TESTERS}>
-								Conviértete en tester
+								✨ Conviértete en Tester
+							</a>
+							<a class="btn" href={WHATSAPP} target="_blank" rel="noopener noreferrer">
+								Contactar por WhatsApp
 							</a>
 						</div>
 					</div>
@@ -60,34 +63,35 @@ const description =
 			<section id="como-funciona" class="section">
 				<div class="container">
 					<div class="section-head">
-						<h2>Cómo funciona</h2>
-						<p class="muted">Tres pasos para que tu pedido o paquete llegue a donde lo necesitas.</p>
+						<span class="section-label">Proceso simple</span>
+						<h2>Cómo funciona ComPay Delivery</h2>
+						<p class="muted">Tres simples pasos para que tu pedido o paquete llegue a su destino de forma impecable.</p>
 					</div>
 					<div class="flow">
 						<div class="flow-item">
 							<div class="flow-left"><span class="flow-n">01</span></div>
 							<div class="flow-body">
-								<h3>Pide en segundos</h3>
+								<h3>Pide o programa en segundos</h3>
 								<p>
-									Elige qué quieres enviar, la dirección de origen y destino, y el momento. Como tu pedido, así como un paquete de documentos o compras.
+									Indica qué necesitas enviar o comprar, el origen y el destino. Ideal para comida de restaurantes, documentos urgentes o compras locales.
 								</p>
 							</div>
 						</div>
 						<div class="flow-item">
 							<div class="flow-left"><span class="flow-n">02</span></div>
 							<div class="flow-body">
-								<h3>Sigue al mensajero en el mapa</h3>
+								<h3>Sigue al mensajero en vivo en el mapa</h3>
 								<p>
-									Un mensajero acepta el pedido. Verás su ubicación en tiempo real, podrás chatear con él y coordinar direcciones o horarios desde la app.
+									Un mensajero verificado acepta tu solicitud. Podrás ver su ubicación exacta en tiempo real, chatear con él y coordinar cualquier detalle.
 								</p>
 							</div>
 						</div>
 						<div class="flow-item">
 							<div class="flow-left"><span class="flow-n">03</span></div>
 							<div class="flow-body">
-								<h3>Recibe y paga como prefieras</h3>
+								<h3>Recibe y paga con flexibilidad</h3>
 								<p>
-									Al recibir, confirma la entrega con el código que te muestre la app. Paga en efectivo, Transfermóvil o EnZona, según lo disponible en tu zona.
+									Valida la entrega de forma segura en la app. Paga en efectivo, Transfermóvil o EnZona según la disponibilidad de tu zona.
 								</p>
 							</div>
 						</div>
@@ -98,15 +102,14 @@ const description =
 			<section id="contacto" class="section section-cta">
 				<div class="container">
 					<div class="cta-box card">
-						<h2>¿Pedir o entregar? Empieza por el canal.</h2>
+						<h2>¿Listo para probar el futuro de las entregas?</h2>
 						<p class="muted">
-							¿Quieres probar la beta, convertirte en mensajero o saber cuándo salga la app?
-							Escríbenos y te orientamos.
+							Únete a nuestro programa beta, sé mensajero asociado o descubre cuándo lanzamos oficialmente en tu zona.
 						</p>
 						<div class="cta-btns">
-							<a class="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+							<a class="btn btn-primary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">💬 Escribir por WhatsApp</a>
 							<a class="btn" href={TELEGRAM} target="_blank" rel="noopener noreferrer">Telegram</a>
-							<a class="btn" href={EMAIL}>Email</a>
+							<a class="btn" href={EMAIL}>Enviar Email</a>
 						</div>
 					</div>
 				</div>
@@ -120,14 +123,14 @@ const description =
 						<span class="brand-mark" aria-hidden="true"></span>
 						<span class="brand-name">ComPay <span class="brand-sub">Delivery</span></span>
 					</a>
-					<p class="muted footer-tag">Pedidos y paquetes, entregados con garantía.</p>
+					<p class="muted footer-tag">Pedidos y paquetes, entregados con máxima garantía.</p>
 				</div>
 				<nav class="footer-nav" aria-label="Navegación del pie">
 					<a href="#como-funciona">Cómo funciona</a>
 					<a href={TESTERS}>Tester</a>
 					<a href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
 				</nav>
-				<p class="muted footer-copy">© {year} ComPay Delivery</p>
+				<p class="muted footer-copy">© {year} ComPay Delivery. Todos los derechos reservados.</p>
 			</div>
 		</footer>
 	</div>
